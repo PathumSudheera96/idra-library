@@ -1,0 +1,17 @@
+wp-admin/
+wp-includes/
+
+wp-content/uploads/
+wp-content/cache/
+wp-content/debug.log
+
+node_modules/
+vendor/
+
+.env
+.DS_Store
+Thumbs.db
+
+*.log
+.vscode/
+.idea/
